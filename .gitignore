@@ -1,0 +1,41 @@
+# Secrets and local configuration
+**/.env
+**/knowledge.env
+**/*.local.env
+!config/*.env.example
+
+# Python
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+
+# Node
+**/node_modules/
+**/.pnpm-store/
+
+# Generated artifacts and private retrieval data
+**/output/
+**/temp/
+**/test_output/
+**/cache/
+**/logs/
+**/retrieval_results.jsonl
+**/evidence_pack.json
+**/source_manifest.json
+**/*.pptx
+**/*.ppt
+**/*.pdf
+**/*.png
+**/*.jpg
+**/*.jpeg
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local packages
+*.zip

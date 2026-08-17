@@ -1,0 +1,7 @@
+interface:
+  display_name: "PPT Knowledge Studio"
+  short_description: "融合百炼知识生成、图片还原与知识增强可编辑 PPT"
+  default_prompt: "Use $ppt-knowledge-studio to create, rebuild, or knowledge-enrich a PowerPoint presentation."
+
+policy:
+  allow_implicit_invocation: true

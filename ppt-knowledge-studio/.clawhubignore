@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+knowledge.env
+output/
+temp/
+test_output/
+*.pptx
+*.pdf
+*.png
+*.jpg
+*.jpeg

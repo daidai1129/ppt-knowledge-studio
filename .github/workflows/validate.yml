@@ -1,0 +1,31 @@
+name: Validate Skill Package
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Validate repository and Python syntax
+        run: python tools/validate_repo.py
+
+      - name: Validate JavaScript syntax
+        run: node --check ppt-knowledge-studio/scripts/rebuild/build_deck_from_maps.mjs
